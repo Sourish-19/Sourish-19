@@ -29,7 +29,7 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ring,.sweep,.cf{display:none}}</style>
 <rect x=".5" y=".5" width="859" height="225" rx="18" fill="#F6F2EA" stroke="#E1DACB"/>
 <text x="40" y="52" class="serif rise" font-size="28" fill="#19181D" style="animation-delay:0.200s">A year of commits</text>
-<text x="820" y="50" text-anchor="end" class="mono fade" font-size="11.5" fill="#76716A" style="animation-delay:0.300s"><tspan class="mm" fill="#6B4EFF">543</tspan> contributions · 30 Nov 2025 — 4 Dec 2026</text>
+<text x="820" y="50" text-anchor="end" class="mono fade" font-size="11.5" fill="#76716A" style="animation-delay:0.300s"><tspan class="mm" fill="#6B4EFF">584</tspan> contributions · 30 Nov 2025 — 5 Dec 2026</text>
 <rect x="68.0" y="88.0" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.350s"><title>0 contributions on 30 Nov 2025</title></rect>
 <rect x="68.0" y="102.2" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.358s"><title>0 contributions on 1 Dec 2025</title></rect>
 <rect x="68.0" y="116.3" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.366s"><title>0 contributions on 2 Dec 2025</title></rect>
@@ -67,7 +67,7 @@
 <rect x="124.6" y="172.9" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.486s"><title>0 contributions on 3 Jan 2026</title></rect>
 <rect x="138.8" y="88.0" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.460s"><title>0 contributions on 4 Jan 2026</title></rect>
 <rect x="138.8" y="102.2" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:0.468s"><title>3 contributions on 5 Jan 2026</title></rect>
-<rect x="138.8" y="116.3" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:0.476s"><title>9 contributions on 6 Jan 2026</title></rect>
+<rect x="138.8" y="116.3" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:0.476s"><title>9 contributions on 6 Jan 2026</title></rect>
 <rect x="138.8" y="130.4" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.484s"><title>0 contributions on 7 Jan 2026</title></rect>
 <rect x="138.8" y="144.6" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.492s"><title>0 contributions on 8 Jan 2026</title></rect>
 <rect x="138.8" y="158.8" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.500s"><title>0 contributions on 9 Jan 2026</title></rect>
@@ -75,7 +75,7 @@
 <rect x="152.9" y="88.0" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.482s"><title>0 contributions on 11 Jan 2026</title></rect>
 <rect x="152.9" y="102.2" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.490s"><title>0 contributions on 12 Jan 2026</title></rect>
 <rect x="152.9" y="116.3" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.498s"><title>0 contributions on 13 Jan 2026</title></rect>
-<rect x="152.9" y="130.4" width="11" height="11" rx="3" fill="#7F63FF" class="pop fb" style="animation-delay:0.506s"><title>15 contributions on 14 Jan 2026</title></rect>
+<rect x="152.9" y="130.4" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:0.506s"><title>15 contributions on 14 Jan 2026</title></rect>
 <rect x="152.9" y="144.6" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.514s"><title>0 contributions on 15 Jan 2026</title></rect>
 <rect x="152.9" y="158.8" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.522s"><title>0 contributions on 16 Jan 2026</title></rect>
 <rect x="152.9" y="172.9" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.530s"><title>0 contributions on 17 Jan 2026</title></rect>
@@ -156,7 +156,7 @@
 <rect x="308.6" y="144.6" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.756s"><title>0 contributions on 2 Apr 2026</title></rect>
 <rect x="308.6" y="158.8" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.764s"><title>0 contributions on 3 Apr 2026</title></rect>
 <rect x="308.6" y="172.9" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.772s"><title>0 contributions on 4 Apr 2026</title></rect>
-<rect x="322.7" y="88.0" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:0.746s"><title>8 contributions on 5 Apr 2026</title></rect>
+<rect x="322.7" y="88.0" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:0.746s"><title>8 contributions on 5 Apr 2026</title></rect>
 <rect x="322.7" y="102.2" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.754s"><title>0 contributions on 6 Apr 2026</title></rect>
 <rect x="322.7" y="116.3" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.762s"><title>0 contributions on 7 Apr 2026</title></rect>
 <rect x="322.7" y="130.4" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.770s"><title>0 contributions on 8 Apr 2026</title></rect>
@@ -166,7 +166,7 @@
 <rect x="336.9" y="88.0" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.768s"><title>0 contributions on 12 Apr 2026</title></rect>
 <rect x="336.9" y="102.2" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.776s"><title>0 contributions on 13 Apr 2026</title></rect>
 <rect x="336.9" y="116.3" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:0.784s"><title>2 contributions on 14 Apr 2026</title></rect>
-<rect x="336.9" y="130.4" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:0.792s"><title>7 contributions on 15 Apr 2026</title></rect>
+<rect x="336.9" y="130.4" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:0.792s"><title>7 contributions on 15 Apr 2026</title></rect>
 <rect x="336.9" y="144.6" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.800s"><title>0 contributions on 16 Apr 2026</title></rect>
 <rect x="336.9" y="158.8" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.808s"><title>0 contributions on 17 Apr 2026</title></rect>
 <rect x="336.9" y="172.9" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:0.816s"><title>0 contributions on 18 Apr 2026</title></rect>
@@ -239,7 +239,7 @@
 <rect x="478.4" y="130.4" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.012s"><title>0 contributions on 24 Jun 2026</title></rect>
 <rect x="478.4" y="144.6" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.020s"><title>0 contributions on 25 Jun 2026</title></rect>
 <rect x="478.4" y="158.8" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.028s"><title>0 contributions on 26 Jun 2026</title></rect>
-<rect x="478.4" y="172.9" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.036s"><title>9 contributions on 27 Jun 2026</title></rect>
+<rect x="478.4" y="172.9" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.036s"><title>9 contributions on 27 Jun 2026</title></rect>
 <rect x="492.5" y="88.0" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.010s"><title>3 contributions on 28 Jun 2026</title></rect>
 <rect x="492.5" y="102.2" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.018s"><title>0 contributions on 29 Jun 2026</title></rect>
 <rect x="492.5" y="116.3" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.026s"><title>0 contributions on 30 Jun 2026</title></rect>
@@ -255,7 +255,7 @@
 <rect x="506.7" y="158.8" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.072s"><title>0 contributions on 10 Jul 2026</title></rect>
 <rect x="506.7" y="172.9" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.080s"><title>0 contributions on 11 Jul 2026</title></rect>
 <rect x="520.8" y="88.0" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.054s"><title>0 contributions on 12 Jul 2026</title></rect>
-<rect x="520.8" y="102.2" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.062s"><title>6 contributions on 13 Jul 2026</title></rect>
+<rect x="520.8" y="102.2" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.062s"><title>6 contributions on 13 Jul 2026</title></rect>
 <rect x="520.8" y="116.3" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.070s"><title>0 contributions on 14 Jul 2026</title></rect>
 <rect x="520.8" y="130.4" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.078s"><title>0 contributions on 15 Jul 2026</title></rect>
 <rect x="520.8" y="144.6" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.086s"><title>0 contributions on 16 Jul 2026</title></rect>
@@ -294,11 +294,11 @@
 <rect x="591.6" y="116.3" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.180s"><title>1 contribution on 18 Aug 2026</title></rect>
 <rect x="591.6" y="130.4" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.188s"><title>1 contribution on 19 Aug 2026</title></rect>
 <rect x="591.6" y="144.6" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.196s"><title>1 contribution on 20 Aug 2026</title></rect>
-<rect x="591.6" y="158.8" width="11" height="11" rx="3" fill="#5233E8" class="pop fb" style="animation-delay:1.204s"><title>23 contributions on 21 Aug 2026</title></rect>
+<rect x="591.6" y="158.8" width="11" height="11" rx="3" fill="#7F63FF" class="pop fb" style="animation-delay:1.204s"><title>23 contributions on 21 Aug 2026</title></rect>
 <rect x="591.6" y="172.9" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.212s"><title>1 contribution on 22 Aug 2026</title></rect>
 <rect x="605.7" y="88.0" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.186s"><title>1 contribution on 23 Aug 2026</title></rect>
 <rect x="605.7" y="102.2" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.194s"><title>1 contribution on 24 Aug 2026</title></rect>
-<rect x="605.7" y="116.3" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.202s"><title>7 contributions on 25 Aug 2026</title></rect>
+<rect x="605.7" y="116.3" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.202s"><title>7 contributions on 25 Aug 2026</title></rect>
 <rect x="605.7" y="130.4" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.210s"><title>1 contribution on 26 Aug 2026</title></rect>
 <rect x="605.7" y="144.6" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.218s"><title>1 contribution on 27 Aug 2026</title></rect>
 <rect x="605.7" y="158.8" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.226s"><title>1 contribution on 28 Aug 2026</title></rect>
@@ -307,9 +307,9 @@
 <rect x="619.9" y="102.2" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.216s"><title>1 contribution on 31 Aug 2026</title></rect>
 <rect x="619.9" y="116.3" width="11" height="11" rx="3" fill="#5233E8" class="pop fb" style="animation-delay:1.224s"><title>37 contributions on 1 Sep 2026</title></rect>
 <rect x="619.9" y="130.4" width="11" height="11" rx="3" fill="#5233E8" class="pop fb" style="animation-delay:1.232s"><title>95 contributions on 2 Sep 2026</title></rect>
-<rect x="619.9" y="144.6" width="11" height="11" rx="3" fill="#7F63FF" class="pop fb" style="animation-delay:1.240s"><title>17 contributions on 3 Sep 2026</title></rect>
+<rect x="619.9" y="144.6" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.240s"><title>17 contributions on 3 Sep 2026</title></rect>
 <rect x="619.9" y="158.8" width="11" height="11" rx="3" fill="#5233E8" class="pop fb" style="animation-delay:1.248s"><title>98 contributions on 4 Sep 2026</title></rect>
-<rect x="619.9" y="172.9" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.256s"><title>10 contributions on 5 Sep 2026</title></rect>
+<rect x="619.9" y="172.9" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.256s"><title>10 contributions on 5 Sep 2026</title></rect>
 <rect x="634.0" y="88.0" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.230s"><title>1 contribution on 6 Sep 2026</title></rect>
 <rect x="634.0" y="102.2" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.238s"><title>1 contribution on 7 Sep 2026</title></rect>
 <rect x="634.0" y="116.3" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.246s"><title>1 contribution on 8 Sep 2026</title></rect>
@@ -358,8 +358,8 @@
 <rect x="718.9" y="130.4" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.386s"><title>1 contribution on 21 Oct 2026</title></rect>
 <rect x="718.9" y="144.6" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.394s"><title>1 contribution on 22 Oct 2026</title></rect>
 <rect x="718.9" y="158.8" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.402s"><title>1 contribution on 23 Oct 2026</title></rect>
-<rect x="718.9" y="172.9" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.410s"><title>7 contributions on 24 Oct 2026</title></rect>
-<rect x="733.1" y="88.0" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.384s"><title>8 contributions on 25 Oct 2026</title></rect>
+<rect x="718.9" y="172.9" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.410s"><title>7 contributions on 24 Oct 2026</title></rect>
+<rect x="733.1" y="88.0" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.384s"><title>8 contributions on 25 Oct 2026</title></rect>
 <rect x="733.1" y="102.2" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.392s"><title>1 contribution on 26 Oct 2026</title></rect>
 <rect x="733.1" y="116.3" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.400s"><title>1 contribution on 27 Oct 2026</title></rect>
 <rect x="733.1" y="130.4" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.408s"><title>1 contribution on 28 Oct 2026</title></rect>
@@ -377,7 +377,7 @@
 <rect x="761.4" y="102.2" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.436s"><title>1 contribution on 9 Nov 2026</title></rect>
 <rect x="761.4" y="116.3" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.444s"><title>1 contribution on 10 Nov 2026</title></rect>
 <rect x="761.4" y="130.4" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.452s"><title>1 contribution on 11 Nov 2026</title></rect>
-<rect x="761.4" y="144.6" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.460s"><title>6 contributions on 12 Nov 2026</title></rect>
+<rect x="761.4" y="144.6" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.460s"><title>6 contributions on 12 Nov 2026</title></rect>
 <rect x="761.4" y="158.8" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.468s"><title>1 contribution on 13 Nov 2026</title></rect>
 <rect x="761.4" y="172.9" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.476s"><title>1 contribution on 14 Nov 2026</title></rect>
 <rect x="775.5" y="88.0" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.450s"><title>1 contribution on 15 Nov 2026</title></rect>
@@ -393,13 +393,14 @@
 <rect x="789.6" y="130.4" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.496s"><title>1 contribution on 25 Nov 2026</title></rect>
 <rect x="789.6" y="144.6" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.504s"><title>1 contribution on 26 Nov 2026</title></rect>
 <rect x="789.6" y="158.8" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.512s"><title>1 contribution on 27 Nov 2026</title></rect>
-<rect x="789.6" y="172.9" width="11" height="11" rx="3" fill="#AE9BFF" class="pop fb" style="animation-delay:1.520s"><title>9 contributions on 28 Nov 2026</title></rect>
+<rect x="789.6" y="172.9" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.520s"><title>9 contributions on 28 Nov 2026</title></rect>
 <rect x="803.8" y="88.0" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.494s"><title>1 contribution on 29 Nov 2026</title></rect>
 <rect x="803.8" y="102.2" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.502s"><title>1 contribution on 30 Nov 2026</title></rect>
 <rect x="803.8" y="116.3" width="11" height="11" rx="3" fill="#E9E3D6" class="pop fb" style="animation-delay:1.510s"><title>0 contributions on 1 Dec 2026</title></rect>
 <rect x="803.8" y="130.4" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.518s"><title>1 contribution on 2 Dec 2026</title></rect>
 <rect x="803.8" y="144.6" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.526s"><title>3 contributions on 3 Dec 2026</title></rect>
-<rect x="803.8" y="158.8" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.534s"><title>1 contribution on 4 Dec 2026</title></rect>
+<rect x="803.8" y="158.8" width="11" height="11" rx="3" fill="#D7CEFF" class="pop fb" style="animation-delay:1.534s"><title>2 contributions on 4 Dec 2026</title></rect>
+<rect x="803.8" y="172.9" width="11" height="11" rx="3" fill="#5233E8" class="pop fb" style="animation-delay:1.542s"><title>40 contributions on 5 Dec 2026</title></rect>
 <text x="68.0" y="79" class="mono fade" font-size="10" fill="#76716A" style="animation-delay:0.300s">Nov</text>
 <text x="138.8" y="79" class="mono fade" font-size="10" fill="#76716A" style="animation-delay:0.300s">Jan</text>
 <text x="195.4" y="79" class="mono fade" font-size="10" fill="#76716A" style="animation-delay:0.300s">Feb</text>

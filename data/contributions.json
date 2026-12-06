@@ -1,49 +1,14 @@
 {
   "username": "Sourish-19",
-  "total_contributions": 584,
+  "total_contributions": 585,
   "current_streak": 4,
   "longest_streak": 127,
   "best_day": {
     "date": "2026-09-04",
     "count": 98
   },
-  "updated_at": "2026-12-05 15:35:16Z",
+  "updated_at": "2026-12-06 15:37:48Z",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1861,8 +1826,13 @@
     },
     {
       "date": "2026-12-05",
-      "count": 40,
+      "count": 41,
       "level": 4
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
     }
   ]
 }

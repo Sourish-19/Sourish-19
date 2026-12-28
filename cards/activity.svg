@@ -53,7 +53,7 @@
 <text x="405.0" y="268" text-anchor="middle" class="mono fade" font-size="10" fill="#76716A" style="animation-delay:0.940s">Oct</text>
 <rect x="430" y="224.4" width="28" height="23.6" rx="5" fill="#D3CCBE" class="grow" style="animation-delay:1.000s"><title>45 contributions in Nov 2026</title></rect>
 <text x="444.0" y="268" text-anchor="middle" class="mono fade" font-size="10" fill="#76716A" style="animation-delay:1.000s">Nov</text>
-<rect x="469" y="196.6" width="28" height="51.4" rx="5" fill="#D3CCBE" class="grow" style="animation-delay:1.060s"><title>98 contributions in Dec 2026</title></rect>
+<rect x="469" y="196.1" width="28" height="51.9" rx="5" fill="#D3CCBE" class="grow" style="animation-delay:1.060s"><title>99 contributions in Dec 2026</title></rect>
 <text x="483.0" y="268" text-anchor="middle" class="mono fade" font-size="10" fill="#76716A" style="animation-delay:1.060s">Dec</text>
 <rect x="520" y="76" width="308" height="196" rx="12" fill="#EEE8DC" class="fade" style="animation-delay:0.300s"/>
 <text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:0.600s">0</text>
@@ -61,38 +61,38 @@
 <text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:0.700s">199</text>
 <text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:0.750s">281</text>
 <text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:0.800s">352</text>
-<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:0.850s">412</text>
+<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:0.850s">413</text>
 <text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:0.900s">464</text>
 <text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:0.950s">507</text>
 <text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.000s">542</text>
-<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.050s">570</text>
-<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.100s">592</text>
-<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.150s">608</text>
-<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.200s">620</text>
-<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.250s">628</text>
+<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.050s">571</text>
+<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.100s">593</text>
+<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.150s">609</text>
+<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.200s">621</text>
+<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.250s">629</text>
 <text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.300s">633</text>
-<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.350s">635</text>
-<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.400s">636</text>
-<text x="544" y="128" class="serif cl" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.450s">636</text>
+<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.350s">636</text>
+<text x="544" y="128" class="serif cf" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.400s">637</text>
+<text x="544" y="128" class="serif cl" font-size="38" fill="#6B4EFF" text-anchor="start" style="animation-delay:1.450s">637</text>
 <text x="544" y="148" class="mono fade" font-size="10.5" letter-spacing=".6" fill="#76716A" style="animation-delay:0.600s">CONTRIBUTIONS</text>
 <text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.720s">0</text>
 <text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.770s">28</text>
 <text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.820s">53</text>
 <text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.870s">75</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.920s">93</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.920s">94</text>
 <text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.970s">110</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.020s">123</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.020s">124</text>
 <text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.070s">135</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.120s">144</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.170s">151</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.220s">157</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.270s">162</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.320s">165</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.370s">167</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.420s">168</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.470s">169</text>
-<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.520s">169</text>
-<text x="692" y="128" class="serif cl" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.570s">169</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.120s">145</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.170s">152</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.220s">158</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.270s">163</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.320s">166</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.370s">168</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.420s">169</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.470s">170</text>
+<text x="692" y="128" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.520s">170</text>
+<text x="692" y="128" class="serif cl" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.570s">170</text>
 <text x="692" y="148" class="mono fade" font-size="10.5" letter-spacing=".6" fill="#76716A" style="animation-delay:0.720s">ACTIVE DAYS</text>
 <text x="544" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.840s">0d</text>
 <text x="544" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.890s">21d</text>
@@ -116,21 +116,21 @@
 <text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:0.960s">0d</text>
 <text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.010s">2d</text>
 <text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.060s">4d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.110s">5d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.110s">6d</text>
 <text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.160s">7d</text>
 <text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.210s">8d</text>
 <text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.260s">9d</text>
 <text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.310s">10d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.360s">10d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.410s">11d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.460s">11d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.510s">11d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.560s">12d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.610s">12d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.660s">12d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.710s">12d</text>
-<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.760s">12d</text>
-<text x="692" y="202" class="serif cl" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.810s">12d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.360s">11d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.410s">12d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.460s">12d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.510s">12d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.560s">13d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.610s">13d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.660s">13d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.710s">13d</text>
+<text x="692" y="202" class="serif cf" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.760s">13d</text>
+<text x="692" y="202" class="serif cl" font-size="38" fill="#19181D" text-anchor="start" style="animation-delay:1.810s">13d</text>
 <text x="692" y="222" class="mono fade" font-size="10.5" letter-spacing=".6" fill="#76716A" style="animation-delay:0.960s">CURRENT STREAK</text>
 <text x="544" y="256" class="mono fade" font-size="10.5" fill="#76716A" style="animation-delay:1.600s">busiest day · <tspan fill="#19181D">4 Sep 2026</tspan> · 98 contributions</text>
 </svg>
